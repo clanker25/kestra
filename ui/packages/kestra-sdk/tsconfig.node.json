@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "lib": ["es2023"],
+    "moduleDetection": "force",
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": false,
+    "types": ["node"],
+    "strict": true,
+    "noUnusedLocals": false,
+    "esModuleInterop": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": false,
+    "composite": true
+  },
+  "include": ["tsdown.config.ts", "openapi-ts.config.ts"]
+}
