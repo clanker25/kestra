@@ -1,0 +1,18 @@
+/* FIXME: replace this hand-built file input with a design-system component */
+.kel-input-file {
+    & .kel-input__wrapper {
+        padding-left: 0;
+
+        & input {
+            line-height: 1.5;
+        }
+    }
+
+    & .kel-input__inner::file-selector-button {
+        background: var(--ks-btn-primary-bg-default);
+        color: var(--ks-btn-primary-text);
+        border: 0;
+        margin: 2px 10px 0 4px;
+        border-radius: var(--kel-border-radius-base);
+    }
+}
